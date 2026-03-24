@@ -1,0 +1,6 @@
+Food,245.78
+Food,34.0
+Travel,450.34
+Shopping,3440.0
+Food,560.5
+Food,34.0
